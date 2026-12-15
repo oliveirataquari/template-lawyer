@@ -249,7 +249,7 @@
     <!-- =====================================================================
          SOBRE NÓS
     ===================================================================== -->
-    <section id="sobre" class="secao sobre" style="background: url(./assets/img/bg-quem-somos1.jpg) no-repeat; background-size: cover;">
+    <section id="sobre" class="secao sobre secao-fundo">
       <div class="container">
         <div class="row align-items-center gy-5 gx-5">
 
@@ -259,7 +259,7 @@
               <!-- Para usar foto, troque o <i> por:
                    <img src="assets/img/sobre.jpg" alt="Descrição da imagem" width="800" height="600" loading="lazy"> -->
               <!-- <i class="bi bi-image" aria-hidden="true"></i> -->
-               <img src="assets/img/sobre1.jpg" alt="Descrição da imagem" width="800" height="600" loading="lazy">
+              <img src="assets/img/sobre1.jpg" alt="Descrição da imagem" width="800" height="600" loading="lazy">
             </div>
           </div>
 
@@ -286,8 +286,8 @@
 
         </div>
 
-        <div class="row g-4 pt-5" data-aos="fade-up" data-aos-delay="100" >
-          
+        <div class="row g-4 pt-5" data-aos="fade-up" data-aos-delay="100">
+
           <div class="col-md-6 col-lg-4">
             <div class="servicos-card">
               <div class="servicos-card-icone"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
@@ -436,7 +436,8 @@
               <!-- Ícones: https://icons.getbootstrap.com (trocar só o nome "bi-briefcase") -->
               <div class="servicos-card-icone"><i class="bi bi-people" aria-hidden="true"></i></div>
               <h3 class="servicos-card-titulo">Direito Civil</h3>
-              <p class="servicos-card-texto">Contratos, indenizações, responsabilidade civil e conflitos patrimoniais.</p>
+              <p class="servicos-card-texto">Contratos, indenizações, responsabilidade civil e conflitos patrimoniais.
+              </p>
             </div>
           </div>
 
@@ -587,12 +588,12 @@
 
 
 
-        <!-- =====================================================================
+    <!-- =====================================================================
          SERVIÇOS | layout "servicos-cards" (grade de cards com ícone)
          Desktop: 3 colunas | Tablet: 2 colunas | Mobile: 1 coluna
          O id="servicos" é usado pelo menu; a classe define o layout.
          ===================================================================== -->
-    <section id="atendimento" class="secao servicos-cards" >
+    <section id="atendimento" class="secao servicos-cards">
       <div class="container">
 
         <!-- Cabeçalho da seção (padrão reutilizável) -->
@@ -625,7 +626,8 @@
             <div class="servicos-card">
               <div class="servicos-card-icone2"><i class="bi bi-3-square-fill"></i></div>
               <h3 class="servicos-card-titulo">Definição da Estratégia</h3>
-              <p class="servicos-card-texto">Explicamos os próximos passos e orientamos sobre toda a condução do caso.</p>
+              <p class="servicos-card-texto">Explicamos os próximos passos e orientamos sobre toda a condução do caso.
+              </p>
             </div>
           </div>
 
@@ -945,7 +947,7 @@
          Logos em PNG de 320 x 200 px, na pasta assets/img/.
          Para adicionar um cliente, copie um bloco <div class="swiper-slide">.
          ===================================================================== -->
-    <section id="clientes" class="secao secao-fundo logos-carrossel">
+    <section id="clientes" class="secao logos-carrossel">
       <div class="container">
 
         <!-- Cabeçalho da seção (padrão reutilizável) -->
@@ -1111,6 +1113,19 @@
 
         <!-- novalidate: a validação é feita pelo main.js (mensagens do Bootstrap) -->
         <form id="contatoForm" class="contato-form needs-validation" data-whatsapp="5551999999999" novalidate>
+
+          <!-- Setor: o número de WhatsApp de cada setor fica em data-whatsapp
+               (código do país + DDD + número, só dígitos). Para adicionar um setor, copie uma <option>. -->
+          <div class="mb-3">
+            <label for="contatoSetor" class="form-label">Setor</label>
+            <select class="form-select" id="contatoSetor" name="setor" required>
+              <option value="" selected disabled>Selecione o setor</option>
+              <option value="Financeiro" data-whatsapp="5551999990001">Financeiro</option>
+              <option value="RH" data-whatsapp="5551999990002">RH</option>
+              <option value="Administração" data-whatsapp="5551999990003">Administração</option>
+            </select>
+            <div class="invalid-feedback">Escolha um setor.</div>
+          </div>
 
           <div class="mb-3">
             <label for="contatoNome" class="form-label">Nome</label>
