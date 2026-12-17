@@ -425,7 +425,8 @@
         <div class="secao-cabecalho">
           <span class="secao-rotulo">Serviços</span>
           <h2 class="secao-titulo">O que fazemos por você</h2>
-          <p class="secao-subtitulo">Frase curta que apresenta os serviços da empresa.</p>
+          <p class="secao-subtitulo">Atuação jurídica especializada para proteger seus direitos e oferecer segurança em
+            cada decisão.</p>
         </div>
 
         <!-- Grade de cards (para adicionar um serviço, copie e cole um bloco <div class="col-md-6 col-lg-4">) -->
@@ -587,6 +588,23 @@
 
 
 
+    <!-- =====================================================================
+         FAIXA COM IMAGEM FIXA | layout "faixa-imagem" (só estética)
+         A imagem fica parada enquanto a página rola (efeito de "janela").
+         Trocar a imagem: mude o url(...) no style abaixo.
+         Reutilizável: copie o bloco inteiro quantas vezes quiser,
+         com outra imagem e outro id.
+         ===================================================================== -->
+    <section id="faixa-1" class="faixa-imagem" style="background-image: url('assets/img/img-01.jpg');">
+      <div class="container faixa-conteudo" data-aos="fade-up" data-aos-delay="100" >
+        <i class="bi bi-bookmark" style="font-size: 64px;"></i>
+        <h2 class="faixa-titulo">Segurança jurídica começa com escolhas bem orientadas</h2>
+        <p class="faixa-texto">Experiência, estratégia e compromisso em cada área de atuação.</p>
+      </div>
+    </section>
+
+
+
 
     <!-- =====================================================================
          SERVIÇOS | layout "servicos-cards" (grade de cards com ícone)
@@ -661,7 +679,7 @@
         <div class="secao-cabecalho">
           <span class="secao-rotulo">FAQ</span>
           <h2 class="secao-titulo">Perguntas frequentes</h2>
-          <p class="secao-subtitulo">Frase curta que convida o visitante a tirar suas dúvidas.</p>
+          <!-- <p class="secao-subtitulo">Frase curta que convida o visitante a tirar suas dúvidas.</p> -->
         </div>
 
         <!-- Lista de perguntas (para adicionar uma, copie um bloco <div class="faq-item"> e troque os ids faq-1 por faq-7, etc.) -->
@@ -669,7 +687,7 @@
 
           <!-- Item 1: aberto por padrão (para começar fechado, tire o "show" da resposta,
                tire "collapsed" do botão e deixe aria-expanded="false") -->
-          <div class="faq-item">
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="0">
             <h3 class="faq-titulo">
               <button class="faq-pergunta" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1"
                 aria-expanded="true" aria-controls="faq-1">
@@ -683,7 +701,7 @@
           </div>
 
           <!-- Item 2 -->
-          <div class="faq-item">
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
             <h3 class="faq-titulo">
               <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2"
                 aria-expanded="false" aria-controls="faq-2">
@@ -697,7 +715,7 @@
           </div>
 
           <!-- Item 3 -->
-          <div class="faq-item">
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
             <h3 class="faq-titulo">
               <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3"
                 aria-expanded="false" aria-controls="faq-3">
@@ -711,7 +729,7 @@
           </div>
 
           <!-- Item 4 -->
-          <div class="faq-item">
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
             <h3 class="faq-titulo">
               <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-4"
                 aria-expanded="false" aria-controls="faq-4">
@@ -725,7 +743,7 @@
           </div>
 
           <!-- Item 5 -->
-          <div class="faq-item">
+          <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
             <h3 class="faq-titulo">
               <button class="faq-pergunta collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-5"
                 aria-expanded="false" aria-controls="faq-5">
@@ -759,7 +777,7 @@
         <div class="secao-cabecalho">
           <span class="secao-rotulo">Depoimentos</span>
           <h2 class="secao-titulo">O que dizem sobre nós</h2>
-          <p class="secao-subtitulo">Frase curta que apresenta a opinião de quem já foi atendido.</p>
+          <!-- <p class="secao-subtitulo">Frase curta que apresenta a opinião de quem já foi atendido.</p> -->
         </div>
 
         <!-- Carrossel: a classe "swiper" é do Swiper; "depoimentos-swiper" é nossa -->
@@ -875,33 +893,33 @@
           <div class="swiper-wrapper">
 
             <div class="swiper-slide">
-              <a href="https://picsum.photos/id/10/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+              <a href="assets/img/galeria/2151149092.jpg" class="glightbox galeria-item" data-gallery="galeria"
                 aria-label="Ampliar foto 1">
-                <img src="https://picsum.photos/id/10/600/450" alt="Descrição da foto 1" width="600" height="450"
+                <img src="assets/img/galeria/2151149092.jpg" alt="Descrição da foto 1" width="600" height="450"
                   loading="lazy">
               </a>
             </div>
 
             <div class="swiper-slide">
-              <a href="https://picsum.photos/id/11/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+              <a href="assets/img/galeria/2151149097.jpg" class="glightbox galeria-item" data-gallery="galeria"
                 aria-label="Ampliar foto 2">
-                <img src="https://picsum.photos/id/11/600/450" alt="Descrição da foto 2" width="600" height="450"
+                <img src="assets/img/galeria/2151149097.jpg" alt="Descrição da foto 2" width="600" height="450"
                   loading="lazy">
               </a>
             </div>
 
             <div class="swiper-slide">
-              <a href="https://picsum.photos/id/13/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+              <a href="assets/img/galeria/2151780721.jpg" class="glightbox galeria-item" data-gallery="galeria"
                 aria-label="Ampliar foto 3">
-                <img src="https://picsum.photos/id/13/600/450" alt="Descrição da foto 3" width="600" height="450"
+                <img src="assets/img/galeria/2151780721.jpg" alt="Descrição da foto 3" width="600" height="450"
                   loading="lazy">
               </a>
             </div>
 
             <div class="swiper-slide">
-              <a href="https://picsum.photos/id/14/1400/1000" class="glightbox galeria-item" data-gallery="galeria"
+              <a href="assets/img/galeria/2151780736.jpg" class="glightbox galeria-item" data-gallery="galeria"
                 aria-label="Ampliar foto 4">
-                <img src="https://picsum.photos/id/14/600/450" alt="Descrição da foto 4" width="600" height="450"
+                <img src="assets/img/galeria/2151780736.jpg" alt="Descrição da foto 4" width="600" height="450"
                   loading="lazy">
               </a>
             </div>
